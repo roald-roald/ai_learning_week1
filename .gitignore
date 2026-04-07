@@ -1,0 +1,32 @@
+# 🐍 Виртуальное окружение
+venv/
+.env
+.venv/
+
+# 🐍 Кэши и скомпилированные файлы
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 🐍 Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# 📊 Данные и отчёты (не коммитим тяжёлые файлы, но оставляем структуру)
+data/*.csv
+data/*.parquet
+reports/*
+!reports/.gitkeep
+!data/.gitkeep
+
+# 💻 IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 🖥️ ОС
+.DS_Store
+Thumbs.db
