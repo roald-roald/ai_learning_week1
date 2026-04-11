@@ -1,0 +1,11 @@
+📊 Отчёт по data/mock_bank_data.csv
+Строк: 100, Столбцов: 4
+
+📈 Числовые колонки:
+  age: mean=41.56, median=39.5, range=[18.0, 65.0]
+  income: mean=84436.75, median=83664.57, range=[33006.5, 147415.89]
+  credit_score: mean=579.83, median=583.0, range=[305.0, 848.0]
+
+🎯 Распределение is_churned:
+  0: 72 (72.0%)
+  1: 28 (28.0%)
